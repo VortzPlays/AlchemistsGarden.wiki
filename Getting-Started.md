@@ -30,3 +30,4 @@ Place some Amethyst Shards in a furnace of your choice (Furnace/Blast Furnace) t
 
 Place down the Cobweb and right-click the Cobweb with a Molten Amethyst Shard to create a Chrysite Cobweb. Use an Iron Pickaxe (or higher) to mine the Chrysite Cobweb. After that, using the Chrysite String to craft yourself a Leather Glove. With a Leather Glove, you should now be able to harvest magical plants that spawn around your world.
 
+![](https://media.discordapp.net/attachments/679832209720344596/1071514914755203092/image.png?width=1015&height=571)
