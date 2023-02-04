@@ -1,1 +1,11 @@
 ![](https://media.discordapp.net/attachments/654833035279204373/1046165312350986260/alchemystbanner.png?width=1440&height=359)
+
+# Welcome to the **Alchemist's Garden** wiki!
+
+A lot of people have been complaining that there weren't a wiki for the mod, but now here it is!
+
+In here you shall find the answer to _(most of)_ your questions!
+
+If you have any other questions that are not answered, head to our Discord server!
+
+https://discord.gg/Gutqd4DuJh
