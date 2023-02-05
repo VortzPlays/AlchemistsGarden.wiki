@@ -16,8 +16,6 @@ The Dungeon has 4 underground floor, the last one being the treasure room. Reach
 
 ![](https://media.discordapp.net/attachments/679832209720344596/1071924921871118416/2023-02-05_17.46.44.png?width=1031&height=580)
 
-![](https://media.discordapp.net/attachments/1055265038753071184/1055265039285760061/image.png)
-
 # Spider Pit
 
 The Spider Pit is the second dungeon after the Gnome King Den.
@@ -29,6 +27,4 @@ On the surface, the dungeon looks like a pit covered by leaves and fallen trees.
 _Unlike the Gnome King Den, the player will be able to access the dungeon without needing to defeat the boss, but watch out for the Spiderlings! The Spider Pit is a great place to get some loot early game._
 
 ![](https://media.discordapp.net/attachments/679832209720344596/1071933611563032647/2023-02-05_18.10.57.png?width=1031&height=580)
-
-![](https://media.discordapp.net/attachments/1055265038753071184/1055265039826817054/image.png)
 
