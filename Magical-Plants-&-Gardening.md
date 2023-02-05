@@ -47,7 +47,7 @@ Hungry Grass is an interesting species of grass. Anything that touches it, will 
 
 # Sthirn Bush
 
-Sthirn Bush is basically a bush covered in slime. It's pretty hard to move through a patch of them, because their twigs slow down your movement. Sthrin Bushes grow in swamps.
+Sthirn Bush is basically a bush covered in slime. It's pretty hard to move through a patch of them, because their slimy twigs slow down your movement. Sthrin Bushes grow in swamps.
 
 Sthirn Bushes can be fed to Sheep to retrieve a Bezoar Stone from their stomach.
 
@@ -69,11 +69,13 @@ Glow Fungi are used to create the Glow Fungus Ring.
 
 Toxic Cap is a strange fungus that grows in swamps and jungles. The only thing that can be noticed is their cap, their stem is buried in the ground. Do not walk on Toxic Caps unless you're wearing Leather Boots or you're risking to be poisoned by its spores.
 
+Toxic Caps are known as _Poisonous Mines_ simply because they will poison and explode when in contact with an entity.
+
 Toxic Caps are used to create the Resistance Ring.
 
 # Exaustum Allium
 
-Exaustum Allium is a flower that is slowly drying up in the isolated deserts that its found in, so they will attempt to suck the energy of anything that touches them, making the victim weak and exhausted.
+Exaustum Allium is a flower that is slowly drying up in the deserts that its found in, so they will attempt to suck the energy of anything that touches them, making the victim weak and exhausted.
 
 # Blood Rose
 
