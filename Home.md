@@ -6,6 +6,8 @@ A lot of people have been complaining that there weren't a wiki for the mod, but
 
 In here you shall find the answer to _(most of)_ your questions!
 
+The wiki only contains the most important info and the core features, so it's not a perfect representation of all of the features!
+
 If you have any other questions that are not answered, head to our Discord server!
 
 https://discord.gg/Gutqd4DuJh
