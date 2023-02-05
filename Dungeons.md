@@ -15,3 +15,4 @@ There's only two interesting blocks on the garden floor: the Burrow Gate and the
 ![](https://media.discordapp.net/attachments/679832209720344596/1071924921871118416/2023-02-05_17.46.44.png?width=1031&height=580)
 
 # Spider Pit
+
