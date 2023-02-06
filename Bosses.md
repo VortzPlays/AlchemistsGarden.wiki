@@ -73,4 +73,40 @@ The Spider Queen will spit acid balls at you that spawn Acid Puddles on contact 
 
 **Strategy**:
 
-As soon as you summon her, run upstairs as quick as you can (you must distance from her). Use a ranged weapon to deal damage to her. Clear the Acid Puddles around the place you're standing in with items that do not have a durability or they will lose durability. Do not clear with your hand (for obvious reasons). Use Bezoars Stones to remove poison and heal yourself. If Spiderlings manage to get close to you, use a weapon
+As soon as you summon her, run upstairs as quick as you can (you must distance from her). Use a ranged weapon to deal damage to her. Clear the Acid Puddles around the place you're standing in with items that do not have a durability or they will lose durability. Do not clear with your hand (for obvious reasons). Use Bezoars Stones to remove poison and heal yourself. If Spiderlings manage to get close to you, use a melee weapon.
+
+# How to Summon the Frost Army _(Frost Army Effigy)_
+
+The Frost Army is a summonable seasonal event _(check out Seasonal Content page for more info)_.
+
+The Frost Army is the only way to obtain Snowflakes which are a currency that is used to trade with the Festive Gnome.
+
+To Summon the Frozen Army, you must use a Frozen Shard on a Brick Fireplace inside of a Cold Biome.
+
+Here is the recipe for the Brick Fireplace:
+
+![](https://media.discordapp.net/attachments/679832209720344596/1071958805438533632/image.png)
+
+The Brick Fireplace is also used to summon the Festive Gnome.
+
+The Frozen Shard can be obtained from certain mobs that spawn in cold biomes.
+
+Here is the list of the mobs:
+
+- **Frozen Shroom**
+- **Ice Giant Head**
+- **Baby Yeti**
+- **Yeti**
+
+# How to defeat the Frost Army
+
+![](https://media.discordapp.net/attachments/679832209720344596/1071960702882943067/2023-02-05_20.08.06.png?width=1031&height=580)
+
+**Strategy**:
+
+There aren't any specific strategies for defeating the Frost Army. Just make sure you have a good melee weapon and some good armor. Just take your time to defeat every mob summoned by the Frost Army Effigy before attacking the Effigy again. Try to deal as much damage as possible every hit.
+
+
+
+
+
