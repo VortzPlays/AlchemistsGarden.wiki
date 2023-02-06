@@ -67,7 +67,7 @@ The Spider Queen will spit acid balls at you that spawn Acid Puddles on contact 
 
 - Prepare to run upstairs as quick as you can after summoning her, you'd want to distance yourself from her.
 - Try to get yourself a good armor with good durability, because you'll be hit a lot.
-- Set a spawnpoint next to her pit before summoning him to quickly be able to comeback.
+- Set a spawnpoint next to her pit before summoning her to quickly be able to comeback.
 - Use potions/bezoar stones/golden apples to help you.
 - Do not use Minions or melee weapons against her, as they will be ineffective. Bring a melee weapon in case, because Spiderlings will try to run at you.
 
@@ -101,6 +101,13 @@ Here is the list of the mobs:
 # How to defeat the Frost Army
 
 ![](https://media.discordapp.net/attachments/679832209720344596/1071960702882943067/2023-02-05_20.08.06.png?width=1031&height=580)
+
+**Preparation** (before fighting it):
+
+- Try to get yourself a good weapon and armor.
+- Set a spawnpoint next to the area before summoning it to quickly be able to comeback.
+- Use potions/bezoar stones/golden apples to help you.
+- Use Minions to distract the mobs summoned by the Frost Army Effigy.
 
 **Strategy**:
 
