@@ -1,6 +1,6 @@
 # Bosses
 
-_Bosses are powerful evil entities that force the peaceful ones to live in fear..._
+_Bosses are powerful evil entities that force the peaceful ones to live in fear... Bosses drops a lot of valuable items and allow you to progress further in the mod._
 
 # Mini-Bosses
 
@@ -22,11 +22,11 @@ The Recipe of the Creep Orchid Bundles:
 
 The Gnome King has three different abilities:
 
-**Call for Help** - The Gnome King summons a Gnome to help him.
+- **Call for Help** - The Gnome King summons a Gnome to help him.
 
-**Regeneration** - The Gnome King will randomly regenerate 5 health points (this ability disappears after reaching a certain amount of health points).
+- **Regeneration** - The Gnome King will randomly regenerate 5 health points (this ability disappears after reaching a certain amount of health points).
 
-**Explosion** - The Gnome King creates a small explosion launching himself and his Gnomes in the air (so hiding on a pillar wouldn't really be possible).
+- **Explosion** - The Gnome King creates a small explosion launching himself and his Gnomes in the air (so hiding on a pillar wouldn't really be possible).
 
 **The Gnome King is a tough boss to defeat, so here are some tips to defeat him:**
 
@@ -37,7 +37,7 @@ The Gnome King has three different abilities:
 - Set a spawnpoint next to his den before summoning him to quickly be able to comeback.
 - Make sure you won't be fighting during the night.
 - Use Minions to distract him.
-- Use potions/bezoar stones to help you.
+- Use potions/bezoar stones/golden apples to help you.
 
 **Strategy**:
 
@@ -52,3 +52,25 @@ _"Spiders used to keep the Overworld in fear under the rule of the Spider Queen.
 # How to defeat the Spider Queen
 
 ![](https://media.discordapp.net/attachments/679832209720344596/1071954989171351622/2023-02-05_19.45.30.png?width=1031&height=580)
+
+The Spider Queen has two abilities:
+
+- **Egg Lay**: The Spider Queen lays an egg that when stepped on will spawn a bunch of Spiderlings.
+
+- **Call for Help**: The Spider Queen summons a Spiderling to aid her in combat.
+
+The Spider Queen will spit acid balls at you that spawn Acid Puddles on contact (which poisons anything that interacts with it).
+
+# How to defeat the Spider Queen
+
+**Preparation** (before fighting him):
+
+- Prepare to run upstairs as quick as you can after summoning her, you'd want to distance yourself from her.
+- Try to get yourself a good armor with good durability, because you'll be hit a lot.
+- Set a spawnpoint next to her pit before summoning him to quickly be able to comeback.
+- Use potions/bezoar stones/golden apples to help you.
+- Do not use Minions or melee weapons against her, as they will be ineffective. Bring a melee weapon in case, because Spiderlings will try to run at you.
+
+**Strategy**:
+
+As soon as you summon her, run upstairs as quick as you can (you must distance from her). Use a ranged weapon to deal damage to her. Clear the Acid Puddles around the place you're standing in with items that do not have a durability or they will lose durability. Do not clear with your hand (for obvious reasons). Use Bezoars Stones to remove poison and heal yourself. If Spiderlings manage to get close to you, use a weapon
