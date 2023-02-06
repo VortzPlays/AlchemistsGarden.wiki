@@ -63,7 +63,7 @@ The Spider Queen will spit acid balls at you that spawn Acid Puddles on contact 
 
 # How to defeat the Spider Queen
 
-**Preparation** (before fighting him):
+**Preparation** (before fighting her):
 
 - Prepare to run upstairs as quick as you can after summoning her, you'd want to distance yourself from her.
 - Try to get yourself a good armor with good durability, because you'll be hit a lot.
