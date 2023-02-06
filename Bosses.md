@@ -24,11 +24,21 @@ The Gnome King has three different abilities:
 
 **Call for Help** - The Gnome King summons a Gnome to help him.
 
-**Regeneration** - The Gnome King will randomly regenerate 5 health points (this ability dissappears after reaching a certain point).
+**Regeneration** - The Gnome King will randomly regenerate 5 health points (this ability disappears after reaching a certain amount of health points).
 
 **Explosion** - The Gnome King creates a small explosion launching himself and his Gnomes in the air (so hiding on a pillar wouldn't really be possible).
 
 **The Gnome King is a tough boss to defeat, so here are some tips to defeat him:**
 
-**Preparation**:
+**Preparation** (before fighting him):
 
+- Build an arena from explosion proof blocks such as Obsidian on where you'll be fighting him to ease the fight and prevent damage.
+- Fighting with Iron Armor will be tough, so try to get yourself a good armor with good durability, because you'll be hit a lot.
+- Set a spawnpoint next to his den before summoning him to quickly be able to comeback.
+- Make sure you won't be fighting during the night.
+- Use Minions to distract him.
+- Use potions/bezoar stones to help you.
+
+**Strategy**:
+
+A good strategy to defeat him would be to get a good armor and use Minions to distract him. Using a shield to block his attacks can be pretty useful. You'll also need a quick a way to regenerate health, so use potions or bezoar stones for that. 
