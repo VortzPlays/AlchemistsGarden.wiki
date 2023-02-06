@@ -42,3 +42,9 @@ The Gnome King has three different abilities:
 **Strategy**:
 
 A good strategy to defeat him would be to get a good armor and use Minions to distract him. Using a shield to block his attacks can be pretty useful. You'll also need a quick a way to regenerate health, so use potions or bezoar stones for that. Use a sword or some other melee weapon to attack him and try to distance yourself away from him.
+
+# How to Summon the Spider Queen
+
+The Spider Queen is the second boss after the Gnome King. To summon the Spider Queen, you must locate a Webby Keyhole inside of a Spider Pit. You'll then need to use the King's Shovel (which is an exclusive item dropped by the Gnome King) on the Webby Keyhole to free the Spider Queen.
+
+_"Spiders used to keep the Overworld in fear under the rule of the Spider Queen. The Gnomes were the most affected by it. So one day, the Gnome King decided to stop that massacre and went to challenge the Spider Queen. The battle was legendary. But the Gnome King knew that he wouldn't be able to defeat her because of how powerful she was, so he locked the Spider Queen inside of her dungeon, never to be seen again..."_
