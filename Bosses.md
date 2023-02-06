@@ -41,4 +41,4 @@ The Gnome King has three different abilities:
 
 **Strategy**:
 
-A good strategy to defeat him would be to get a good armor and use Minions to distract him. Using a shield to block his attacks can be pretty useful. You'll also need a quick a way to regenerate health, so use potions or bezoar stones for that. 
+A good strategy to defeat him would be to get a good armor and use Minions to distract him. Using a shield to block his attacks can be pretty useful. You'll also need a quick a way to regenerate health, so use potions or bezoar stones for that. Use a sword or some other melee weapon to attack him and try to distance yourself away from him.
