@@ -23,7 +23,9 @@ The Recipe of the Creep Orchid Bundles:
 The Gnome King has three different abilities:
 
 **Call for Help** - The Gnome King summons a Gnome to help him.
+
 **Regeneration** - The Gnome King will randomly regenerate 5 health points (this ability dissappears after reaching a certain point).
+
 **Explosion** - The Gnome King creates a small explosion launching himself and his Gnomes in the air (so hiding on a pillar wouldn't really be possible).
 
 **The Gnome King is a tough boss to defeat, so here are some tips to defeat him:**
