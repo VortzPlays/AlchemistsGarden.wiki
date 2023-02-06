@@ -47,4 +47,8 @@ A good strategy to defeat him would be to get a good armor and use Minions to di
 
 The Spider Queen is the second boss after the Gnome King. To summon the Spider Queen, you must locate a Webby Keyhole inside of a Spider Pit. You'll then need to use the King's Shovel (which is an exclusive item dropped by the Gnome King) on the Webby Keyhole to free the Spider Queen.
 
-_"Spiders used to keep the Overworld in fear under the rule of the Spider Queen. The Gnomes were the most affected by it. So one day, the Gnome King decided to stop that massacre and went to challenge the Spider Queen. The battle was legendary. But the Gnome King knew that he wouldn't be able to defeat her because of how powerful she was, so he locked the Spider Queen inside of her dungeon, never to be seen again..."_
+_"Spiders used to keep the Overworld in fear under the rule of the Spider Queen. The Gnomes were the most affected by it. So one day, the Gnome King decided to stop that massacre and went to challenge the Spider Queen. The battle was legendary. But the Gnome King knew that he wouldn't be able to defeat her because of how powerful she was, so he locked the Spider Queen inside of her dungeon never to be seen again until some adventurer would liberate her to get rid of her once and for all..."_ - **Prophecy of the Overworld Chapter 2, Page 3**
+
+# How to defeat the Spider Queen
+
+![](https://media.discordapp.net/attachments/679832209720344596/1071954989171351622/2023-02-05_19.45.30.png?width=1031&height=580)
