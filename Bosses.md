@@ -113,7 +113,13 @@ Here is the list of the mobs:
 
 There aren't any specific strategies for defeating the Frost Army. Just make sure you have a good melee weapon and some good armor. Just take your time to defeat every mob summoned by the Frost Army Effigy before attacking the Effigy again. Try to deal as much damage as possible every hit.
 
+# Where to find the Alpha Shroom?
 
+Alpha Shrooms are giant shrooms that roam around forests. They're pretty rare. Alpha Shrooms are a good source of Glittering Spores (which is a rare item that allows you to upgrade/repair certain items). Alpha Shrooms are considered as mini-bosses.
+
+The Alpha Shroom will aggressively charge at players at great speed and flee away when attacked, which makes them pretty unpredictable.
+
+![](https://media.discordapp.net/attachments/679832209720344596/1075925335272599603/image.png?width=1015&height=571)
 
 
 
