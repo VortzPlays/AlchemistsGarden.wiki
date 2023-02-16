@@ -115,11 +115,12 @@ There aren't any specific strategies for defeating the Frost Army. Just make sur
 
 # Where to find the Alpha Shroom?
 
+![](https://media.discordapp.net/attachments/679832209720344596/1075925335272599603/image.png?width=1015&height=571)
+
 Alpha Shrooms are giant shrooms that roam around forests. They're pretty rare. Alpha Shrooms are a good source of Glittering Spores (which is a rare item that allows you to upgrade/repair certain items). Alpha Shrooms are considered as mini-bosses.
 
 The Alpha Shroom will aggressively charge at players at great speed and flee away when attacked, which makes them pretty unpredictable.
 
-![](https://media.discordapp.net/attachments/679832209720344596/1075925335272599603/image.png?width=1015&height=571)
 
 
 
