@@ -11,3 +11,5 @@ The wiki only contains the most important info and the core features, so it's no
 If you have any other questions that are not answered, head to our Discord server!
 
 https://discord.gg/Gutqd4DuJh
+
+The Wiki is a work in progress, so might not contain all the information, but it should slowly be added, if you want to help expanding the wiki, contact me on Discord!
