@@ -12,4 +12,4 @@ If you have any other questions that are not answered, head to our Discord serve
 
 https://discord.gg/Gutqd4DuJh
 
-The Wiki is a work in progress, so might not contain all the information, but it should slowly be added, if you want to help expanding the wiki, contact me on Discord!
+The wiki is a work in progress, so might not contain all the information, but it should slowly be added, if you want to help expanding the wiki, contact me on Discord!
