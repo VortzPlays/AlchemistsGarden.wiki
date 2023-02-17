@@ -42,6 +42,8 @@ Drops of the Santa's Sack:
 - Glittering Spores
 - Summoning Staves from all the "Snowy" mobs
 
+**WARNING: The drops of the sack will spawn on you, so other players that are nearby might be able to pickup the drops.**
+
 # How to animate the Gingerbread man cookie?
 
 Using the Christmas magic, you can animate a Gingerbread man cookie!
