@@ -52,3 +52,4 @@ The Live Gingerbread Man is a special minion. Unlike other minions, it will not 
 
 _A burp sound can be heard when the effect is applied._
 
+![image](https://user-images.githubusercontent.com/93345278/219517586-a3d4e8c5-6429-48c6-bec0-2048746509f2.png)
