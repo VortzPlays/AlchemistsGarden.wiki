@@ -42,5 +42,13 @@ Drops of the Santa's Sack:
 - Glittering Spores
 - Summoning Staves from all the "Snowy" mobs
 
+# How to animate the Gingerbread man cookie?
 
+Using the Christmas magic, you can animate a Gingerbread man cookie!
+
+![image](https://user-images.githubusercontent.com/93345278/219517302-40659510-22aa-4e4c-9a33-58688ae4d111.png)
+
+The Live Gingerbread Man is a special minion. Unlike other minions, it will not attack aggressive mobs and will instead follow the player, randomly granting the player with a Saturation effect.
+
+_A burp sound can be heard when the effect is applied._
 
