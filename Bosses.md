@@ -14,7 +14,7 @@ The Royal Burrow is a block that looks similarly to a burrow but is surrounded b
 
 The Recipe of the Creep Orchid Bundles:
 
-![]![image](https://user-images.githubusercontent.com/93345278/221303147-e1a66f34-bbb2-425c-ba1c-40e943f78805.png)
+![image](https://user-images.githubusercontent.com/93345278/221304530-955afaaf-101e-4b2c-a451-bfb1d8c0f1b9.png)
 
 # How to defeat the Gnome King
 
