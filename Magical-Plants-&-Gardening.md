@@ -83,7 +83,7 @@ Blood Roses grow in snowy biomes. It was previously believed that Blood Roses co
 
 Blood Roses are used to create the Regeneration Ring.
 
-A famous Alchemist discovered that blood roses actually do not collected the blood of entities but only a sample of their energy.
+A famous Alchemist discovered that blood roses actually did not collect the blood of entities but only a sample of their energy.
 
 # Brambleroot
 
