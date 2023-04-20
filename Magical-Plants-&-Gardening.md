@@ -79,13 +79,11 @@ Exaustum Allium is a flower that is slowly drying up in the deserts that its fou
 
 # Blood Rose
 
-Blood Roses grow in snowy biomes. They collect the blood of those who pass through them which changes the color of their petals.
-***
-
+Blood Roses grow in snowy biomes. It was previously believed that Blood Roses collected the blood of entities that passed through them, which was found out to be false. The name for this flower was given because of that belief, but also because of the scarlet color of the petals.
 
 Blood Roses are used to create the Regeneration Ring.
 
-**A famous Alchemist discovered that blood roses actually do not collected the blood of entities but only a sample of their energy.**
+A famous Alchemist discovered that blood roses actually do not collected the blood of entities but only a sample of their energy.
 
 # Brambleroot
 
